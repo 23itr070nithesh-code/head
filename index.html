@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spin Coin Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginBox" class="container">
+  <h2>Login</h2>
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+  <p>Use: admin@gmail.com / 12345</p>
+</div>
+
+<div id="gameBox" class="container hidden">
+  <h2>Spin Coin</h2>
+  <div id="coin">🪙</div>
+  <button onclick="spinCoin()">Spin</button>
+  <p id="result"></p>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
